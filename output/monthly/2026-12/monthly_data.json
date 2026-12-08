@@ -1,0 +1,439 @@
+{
+  "dateParts": {
+    "year": 2026,
+    "month": 12,
+    "day": 8,
+    "mm": "12",
+    "dd": "08",
+    "hour": "15",
+    "minute": "46",
+    "dow": 2,
+    "dayKo": "화",
+    "dayEn": "TUE",
+    "isoDate": "2026-12-08",
+    "isoMonth": "2026-12",
+    "isoWeek": "2026-W50",
+    "koreanFull": "2026년 12월 8일 (화)",
+    "dottedFull": "2026.12.08 (화)",
+    "coverHeader": "2026. 12. 08. TUE.",
+    "timeStr": "15:46 KST"
+  },
+  "macroData": {
+    "collectedAt": "2026-12-08T06:46:08.402Z",
+    "source": "World Bank Open Data",
+    "gdpComparison": [
+      {
+        "code": "KOR",
+        "name": "한국",
+        "prevYear": 2024,
+        "prevValue": 2,
+        "latestYear": 2025,
+        "latestValue": 1
+      },
+      {
+        "code": "USA",
+        "name": "미국",
+        "prevYear": 2024,
+        "prevValue": 2.8,
+        "latestYear": 2025,
+        "latestValue": 2.2
+      },
+      {
+        "code": "JPN",
+        "name": "일본",
+        "prevYear": 2024,
+        "prevValue": -0.2,
+        "latestYear": 2025,
+        "latestValue": 1.2
+      },
+      {
+        "code": "CHN",
+        "name": "중국",
+        "prevYear": 2024,
+        "prevValue": 5,
+        "latestYear": 2025,
+        "latestValue": 5
+      },
+      {
+        "code": "EMU",
+        "name": "유로존",
+        "prevYear": 2024,
+        "prevValue": 0.9,
+        "latestYear": 2025,
+        "latestValue": 1.4
+      },
+      {
+        "code": "OED",
+        "name": "OECD 평균",
+        "prevYear": 2024,
+        "prevValue": 1.8,
+        "latestYear": 2025,
+        "latestValue": 1.8
+      }
+    ],
+    "macroTrendYears": [
+      {
+        "year": 2019,
+        "gdpGrowth": 2.3,
+        "cpiInflation": 0.4
+      },
+      {
+        "year": 2020,
+        "gdpGrowth": -0.7,
+        "cpiInflation": 0.5
+      },
+      {
+        "year": 2021,
+        "gdpGrowth": 4.6,
+        "cpiInflation": 2.5
+      },
+      {
+        "year": 2022,
+        "gdpGrowth": 2.7,
+        "cpiInflation": 5.1
+      },
+      {
+        "year": 2023,
+        "gdpGrowth": 1.6,
+        "cpiInflation": 3.6
+      },
+      {
+        "year": 2024,
+        "gdpGrowth": 2,
+        "cpiInflation": 2.3
+      },
+      {
+        "year": 2025,
+        "gdpGrowth": 1,
+        "cpiInflation": 2.1
+      }
+    ],
+    "incomeEmploymentTrend": [
+      {
+        "year": 2020,
+        "gdpPerCapitaUsd": 33646,
+        "unemploymentPct": 3.9
+      },
+      {
+        "year": 2021,
+        "gdpPerCapitaUsd": 37518,
+        "unemploymentPct": 3.6
+      },
+      {
+        "year": 2022,
+        "gdpPerCapitaUsd": 34822,
+        "unemploymentPct": 2.9
+      },
+      {
+        "year": 2023,
+        "gdpPerCapitaUsd": 35674,
+        "unemploymentPct": 2.7
+      },
+      {
+        "year": 2024,
+        "gdpPerCapitaUsd": 36239,
+        "unemploymentPct": 2.8
+      },
+      {
+        "year": 2025,
+        "gdpPerCapitaUsd": 36227,
+        "unemploymentPct": 2.7
+      }
+    ],
+    "gdpComposition": [
+      {
+        "year": 2021,
+        "privateConsumption": 47.1,
+        "governmentConsumption": 17,
+        "grossInvestment": 32.5,
+        "domesticDemandTotal": 96.6
+      },
+      {
+        "year": 2022,
+        "privateConsumption": 49,
+        "governmentConsumption": 17.6,
+        "grossInvestment": 33.3,
+        "domesticDemandTotal": 99.9
+      },
+      {
+        "year": 2023,
+        "privateConsumption": 49.9,
+        "governmentConsumption": 17.8,
+        "grossInvestment": 31.9,
+        "domesticDemandTotal": 99.6
+      },
+      {
+        "year": 2024,
+        "privateConsumption": 48.5,
+        "governmentConsumption": 17.5,
+        "grossInvestment": 30,
+        "domesticDemandTotal": 96
+      },
+      {
+        "year": 2025,
+        "privateConsumption": 48,
+        "governmentConsumption": 17.6,
+        "grossInvestment": 29.1,
+        "domesticDemandTotal": 94.7
+      }
+    ],
+    "koreaSnapshot": {
+      "gdpGrowth": {
+        "year": 2025,
+        "value": 1
+      },
+      "cpiInflation": {
+        "year": 2025,
+        "value": 2.1
+      },
+      "unemployment": {
+        "year": 2025,
+        "value": 2.7
+      },
+      "exportGrowth": {
+        "year": 2025,
+        "value": 4.2
+      }
+    }
+  },
+  "sectorData": {
+    "collectedAt": "2026-12-08T06:46:08.801Z",
+    "successCount": 12,
+    "totalCount": 12,
+    "items": [
+      {
+        "symbol": "^KQ11",
+        "name": "코스닥",
+        "group": "국내",
+        "latestClose": 728.6699829101562,
+        "momPct": 13.1,
+        "yoyPct": -21.5,
+        "ok": true
+      },
+      {
+        "symbol": "^KS11",
+        "name": "코스피",
+        "group": "국내",
+        "latestClose": 5321.72021484375,
+        "momPct": 5.2,
+        "yoyPct": 28.1,
+        "ok": true
+      },
+      {
+        "symbol": "XLI",
+        "name": "산업재·인프라",
+        "group": "업종",
+        "latestClose": 166.91000366210938,
+        "momPct": 2.6,
+        "yoyPct": 8.1,
+        "ok": true
+      },
+      {
+        "symbol": "XLE",
+        "name": "에너지·정유",
+        "group": "업종",
+        "latestClose": 62.4900016784668,
+        "momPct": 1.4,
+        "yoyPct": 37.6,
+        "ok": true
+      },
+      {
+        "symbol": "XLV",
+        "name": "바이오·헬스",
+        "group": "업종",
+        "latestClose": 185.33999633789062,
+        "momPct": 0.3,
+        "yoyPct": 22.4,
+        "ok": true
+      },
+      {
+        "symbol": "XLF",
+        "name": "글로벌 금융",
+        "group": "업종",
+        "latestClose": 56.25,
+        "momPct": -1.6,
+        "yoyPct": 5.2,
+        "ok": true
+      },
+      {
+        "symbol": "QQQ",
+        "name": "나스닥100",
+        "group": "지수",
+        "latestClose": 644.1599731445312,
+        "momPct": -1.8,
+        "yoyPct": 3.2,
+        "ok": true
+      },
+      {
+        "symbol": "KRW=X",
+        "name": "원·달러 환율",
+        "group": "외환",
+        "latestClose": 1320.1099853515625,
+        "momPct": -2.7,
+        "yoyPct": -10.3,
+        "ok": true
+      },
+      {
+        "symbol": "SOXX",
+        "name": "미국 반도체",
+        "group": "업종",
+        "latestClose": 131.86000061035156,
+        "momPct": -3.4,
+        "yoyPct": 26.5,
+        "ok": true
+      },
+      {
+        "symbol": "GC=F",
+        "name": "국제 금",
+        "group": "원자재",
+        "latestClose": 3807.89990234375,
+        "momPct": -6.6,
+        "yoyPct": -9.7,
+        "ok": true
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI 원유",
+        "group": "원자재",
+        "latestClose": 81.2699966430664,
+        "momPct": -10.5,
+        "yoyPct": 38,
+        "ok": true
+      },
+      {
+        "symbol": "BTC-USD",
+        "name": "비트코인",
+        "group": "대체자산",
+        "latestClose": 47606.76171875,
+        "momPct": -36.2,
+        "yoyPct": -47.5,
+        "ok": true
+      }
+    ]
+  },
+  "policyData": {
+    "collectedAt": "2026-12-08T06:46:08.791Z",
+    "totalCandidates": 55,
+    "items": [
+      {
+        "title": "GTX-D·E·F 추진하고 전주권 광역철도 구축…광역교통망 확충",
+        "source": "뉴시스",
+        "link": "https://www.newsis.com/view/NISX20261208_0003900496",
+        "pubDate": "2026-12-08T06:27:32.000Z",
+        "theme": {
+          "id": "infra_transit",
+          "label": "교통·인프라",
+          "color": "#15467A",
+          "keywords": [
+            "철도",
+            "GTX",
+            "노선",
+            "연장",
+            "국토부",
+            "국토교통부",
+            "고속도로",
+            "공항",
+            "신도시",
+            "교통망",
+            "인프라",
+            "지하철",
+            "트램",
+            "SOC",
+            "건설"
+          ]
+        },
+        "summary": "신규 대도시권으로 선정된 전주권에 새만금 국제공항을 거점으로 공항철도와 연계도로망이 놓인다. 익산역에는 복합환승센터를 조성하고 전주·군산에는 연계환승센터를 설치한다. 국토교통부 대도시권광역교통위원회(대광위)와 한국교통연구원은 8일 오후 세종",
+        "detail": ""
+      },
+      {
+        "title": "새만금 공항철도 연계…익산역 복합환승센터 설치",
+        "source": "뉴시스",
+        "link": "https://www.newsis.com/view/NISX20261208_0003900282",
+        "pubDate": "2026-12-08T05:00:00.000Z",
+        "theme": {
+          "id": "infra_transit",
+          "label": "교통·인프라",
+          "color": "#15467A",
+          "keywords": [
+            "철도",
+            "GTX",
+            "노선",
+            "연장",
+            "국토부",
+            "국토교통부",
+            "고속도로",
+            "공항",
+            "신도시",
+            "교통망",
+            "인프라",
+            "지하철",
+            "트램",
+            "SOC",
+            "건설"
+          ]
+        },
+        "summary": "신규 대도시권으로 선정된 전주권에 새만금 국제공항을 거점으로 공항철도와 연계도로망이 놓인다. 익산역에는 복합환승센터를 조성하고 전주·군산에는 연계환승센터를 설치한다. 국토교통부 대도시권광역교통위원회(대광위)와 한국교통연구원은 8일 오후 세종",
+        "detail": ""
+      },
+      {
+        "title": "65세 정년연장 앞두고...당정, 청년의무 고용비율 확대 ‘진통’",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/economy/12228156",
+        "pubDate": "2026-12-07T09:25:02.000Z",
+        "theme": {
+          "id": "labor_welfare",
+          "label": "고용·주거정책",
+          "color": "#4338CA",
+          "keywords": [
+            "정년",
+            "임금",
+            "고용",
+            "채용",
+            "청년",
+            "대출",
+            "디딤돌",
+            "보금자리",
+            "재건축",
+            "재개발",
+            "정비사업",
+            "임대",
+            "주거"
+          ]
+        },
+        "summary": "당정이 65세 정년연장을 추진하는 가운데, 국회에서는 청년 의무고용 비율을 확대해야 한다는 여야 의원들의 지적이 나오고 있다.",
+        "detail": "정년연장과 ‘패키지’로 입법해야 한다는 취지이지만, 정부에서는 ‘연령 차별’이 될 수 있다는 우려도 나온다."
+      },
+      {
+        "title": "이형일 \"누구나 쉽게 국채 투자…전문딜러 정보공유 기준 마련\"",
+        "source": "뉴시스",
+        "link": "https://www.newsis.com/view/NISX20261208_0003900321",
+        "pubDate": "2026-12-08T06:00:00.000Z",
+        "theme": {
+          "id": "fiscal_budget",
+          "label": "재정·예산",
+          "color": "#9E351B",
+          "keywords": [
+            "예산",
+            "추경",
+            "재정",
+            "세제",
+            "종부세",
+            "세금",
+            "국회",
+            "기획재정부",
+            "기금",
+            "투자",
+            "조원",
+            "국채"
+          ]
+        },
+        "summary": "이형일 경제부총리 겸 재정경제부 장관이 국민의 국채 투자를 쉽게 하고 해외 투자자를 늘리겠다고 밝혔다. 국고채 발행체계를 손질하고 국고채 전문딜러 간 정보공유 기준도 마련할 계획이다. 이 부총리는 '제13회 KTB 국제 컨퍼런스' 개회사에서",
+        "detail": ""
+      }
+    ],
+    "sources": [
+      "뉴시스",
+      "매일경제"
+    ]
+  }
+}

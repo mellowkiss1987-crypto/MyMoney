@@ -1,0 +1,7 @@
+node_modules/
+.env
+config/blogger_auth.json
+references/KakaoTalk_*
+*.log
+.DS_Store
+Thumbs.db

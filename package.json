@@ -1,0 +1,22 @@
+{
+  "name": "mymoney-infographic-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated financial/economic data collection, infographic PNG generation, and blog Markdown publishing pipeline (Daily / Weekly / Monthly)",
+  "scripts": {
+    "daily": "node src/daily/run_daily.mjs",
+    "daily:publish": "node src/daily/run_daily.mjs --publish",
+    "weekly": "node src/weekly/run_weekly.mjs",
+    "weekly:publish": "node src/weekly/run_weekly.mjs --publish",
+    "monthly": "node src/monthly/run_monthly.mjs",
+    "monthly:publish": "node src/monthly/run_monthly.mjs --publish",
+    "verify": "node src/common/verify_outputs.mjs",
+    "blogger:auth": "node src/common/bloggerAuth.mjs"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.7",
+    "playwright-core": "^1.51.0",
+    "rss-parser": "^3.13.0"
+  }
+}

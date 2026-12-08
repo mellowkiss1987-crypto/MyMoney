@@ -1,0 +1,450 @@
+{
+  "dateParts": {
+    "year": 2026,
+    "month": 12,
+    "day": 8,
+    "mm": "12",
+    "dd": "08",
+    "hour": "15",
+    "minute": "44",
+    "dow": 2,
+    "dayKo": "화",
+    "dayEn": "TUE",
+    "isoDate": "2026-12-08",
+    "isoMonth": "2026-12",
+    "isoWeek": "2026-W50",
+    "koreanFull": "2026년 12월 8일 (화)",
+    "dottedFull": "2026.12.08 (화)",
+    "coverHeader": "2026. 12. 08. TUE.",
+    "timeStr": "15:44 KST"
+  },
+  "stockData": {
+    "collectedAt": "2026-12-08T06:44:11.875Z",
+    "periodLabel": "11월 30일~12월 7일(현지시간) 종가 기준, 최근 5거래일 대비",
+    "successCount": 14,
+    "totalCount": 14,
+    "semiconductors": [
+      {
+        "symbol": "NVDA",
+        "name": "엔비디아",
+        "currency": "USD",
+        "latestClose": 130.8699951171875,
+        "baseClose": 152.5500030517578,
+        "weeklyChangePct": -14.211738774737768,
+        "dailyChangePct": -5.720050847241502,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "QCOM",
+        "name": "퀄컴",
+        "currency": "USD",
+        "latestClose": 155.92999267578125,
+        "baseClose": 170.72999572753906,
+        "weeklyChangePct": -8.668660119558911,
+        "dailyChangePct": -3.729090880657372,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "INTC",
+        "name": "인텔",
+        "currency": "USD",
+        "latestClose": 55.63999938964844,
+        "baseClose": 59.20000076293945,
+        "weeklyChangePct": -6.013515755762722,
+        "dailyChangePct": -4.9051427349443815,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "AVGO",
+        "name": "브로드컴",
+        "currency": "USD",
+        "latestClose": 310.2200012207031,
+        "baseClose": 324.29998779296875,
+        "weeklyChangePct": -4.341654980651497,
+        "dailyChangePct": -2.194334956742549,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "MU",
+        "name": "마이크론",
+        "currency": "USD",
+        "latestClose": 678.1199951171875,
+        "baseClose": 690.4600219726562,
+        "weeklyChangePct": -1.7872181535164164,
+        "dailyChangePct": -6.733787316645007,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "AMD",
+        "name": "AMD",
+        "currency": "USD",
+        "latestClose": 428.69000244140625,
+        "baseClose": 427.7799987792969,
+        "weeklyChangePct": 0.21272702433637394,
+        "dailyChangePct": -4.976284851284141,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      }
+    ],
+    "bigtech": [
+      {
+        "symbol": "TSLA",
+        "name": "테슬라",
+        "currency": "USD",
+        "latestClose": 368.1199951171875,
+        "baseClose": 413.7300109863281,
+        "weeklyChangePct": -11.024101384476996,
+        "dailyChangePct": -10.356751348209622,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "MSFT",
+        "name": "마이크로소프트",
+        "currency": "USD",
+        "latestClose": 458.57000732421875,
+        "baseClose": 487.20001220703125,
+        "weeklyChangePct": -5.876437636591527,
+        "dailyChangePct": 1.9044460720486112,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "알파벳",
+        "currency": "USD",
+        "latestClose": 287.75,
+        "baseClose": 295.1600036621094,
+        "weeklyChangePct": -2.5105039877259703,
+        "dailyChangePct": 0.8269334000594547,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "AMZN",
+        "name": "아마존",
+        "currency": "USD",
+        "latestClose": 255.25999450683594,
+        "baseClose": 258.739990234375,
+        "weeklyChangePct": -1.344977915623623,
+        "dailyChangePct": 0.2907395182906128,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "AAPL",
+        "name": "애플",
+        "currency": "USD",
+        "latestClose": 349.4599914550781,
+        "baseClose": 354,
+        "weeklyChangePct": -1.2824882895259535,
+        "dailyChangePct": 1.0379611959904949,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      },
+      {
+        "symbol": "META",
+        "name": "메타",
+        "currency": "USD",
+        "latestClose": 650.5999755859375,
+        "baseClose": 633.469970703125,
+        "weeklyChangePct": 2.704154210151259,
+        "dailyChangePct": 3.9795369814804102,
+        "fromDateLabel": "11월 30일",
+        "toDateLabel": "12월 7일",
+        "ok": true
+      }
+    ],
+    "krChips": [
+      {
+        "symbol": "005930.KS",
+        "name": "삼성전자",
+        "currency": "KRW",
+        "latestClose": 186500,
+        "baseClose": 193200,
+        "weeklyChangePct": -3.4679089026915113,
+        "dailyChangePct": 0.5390835579514826,
+        "fromDateLabel": "12월 1일",
+        "toDateLabel": "12월 8일",
+        "ok": true
+      },
+      {
+        "symbol": "000660.KS",
+        "name": "SK하이닉스",
+        "currency": "KRW",
+        "latestClose": 1268000,
+        "baseClose": 1260000,
+        "weeklyChangePct": 0.6349206349206349,
+        "dailyChangePct": 2.755267423014587,
+        "fromDateLabel": "12월 1일",
+        "toDateLabel": "12월 8일",
+        "ok": true
+      }
+    ]
+  },
+  "issuesData": {
+    "collectedAt": "2026-12-08T06:44:12.759Z",
+    "totalCandidates": 48,
+    "leadIssue": {
+      "rank": 1,
+      "title": "[외환] 원/달러 환율 5.8원 오른 1,320.2원(15:30 기준가)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261208134000002",
+      "pubDate": "2026-12-08T06:30:46.000Z",
+      "theme": {
+        "id": "macro_fx",
+        "label": "금리·환율",
+        "color": "#0F766E",
+        "keywords": [
+          "FOMC",
+          "연준",
+          "기준금리",
+          "국고채",
+          "환율",
+          "달러",
+          "외환",
+          "유가",
+          "브렌트유",
+          "금값",
+          "인플레",
+          "CPI"
+        ]
+      },
+      "leadSummary": "[외환] 원/달러 환율 5.8원 오른 1,320.2원(15:30 기준가)",
+      "bullets": []
+    },
+    "subIssues": [
+      {
+        "rank": 2,
+        "title": "엔비디아 반토막날 동안 44% 올랐다…‘AI찐수혜주’라는 초통령게임",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/it/12228656",
+        "pubDate": "2026-12-08T02:13:22.000Z",
+        "theme": {
+          "id": "semi_ai",
+          "label": "반도체·AI",
+          "color": "#9E351B",
+          "keywords": [
+            "반도체",
+            "AI",
+            "HBM",
+            "파운드리",
+            "삼성전자",
+            "SK하이닉스",
+            "하이닉스",
+            "엔비디아",
+            "브로드컴",
+            "SSD",
+            "오픈AI",
+            "빅테크",
+            "데이터센터"
+          ]
+        },
+        "leadSummary": "초등학생이라면 누구나 한번쯤은 해봤고 지금도 열광하는 글로벌 최고 인기게임 ‘로블록스’가 인공지능(AI) 열풍을 타고 주식 시장에서 고공행진하고 있다.",
+        "bullets": [
+          "초등학생이라면 누구나 한번쯤은 해봤고 지금도 열광하는 글로벌 최고 인기게임 ‘로블록스’가 인공지능(AI) 열풍을 타고 주식 시장에서 고공행진하고 있다.",
+          "게임 속에서 원하는 무엇이든 할 수 있는 샌드박스 장르인 이 게임의 일간 활성이용자(DAU)는 지난 3분기 기준 전세계 180개국, 1억3800만명에 달한다.",
+          "특히 이용자 누구나 ‘게임 속 게임’을 만들고 이를 다른 이용자가 즐기면 수익을 얻을 수 있는 플랫폼 기능이 강점인데, AI 덕분에 이용자들의 게임 창작이 더 쉬워진 만큼 관련 생태계가 더 확대될 것이란 전망에 최근 주가가 급등하는 추세다."
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "데이터센터 반대 여론에 백기 든 빅테크…메타도 '비밀계약' 폐지",
+        "source": "뉴시스",
+        "link": "https://www.newsis.com/view/NISX20261208_0003900045",
+        "pubDate": "2026-12-08T05:18:57.000Z",
+        "theme": {
+          "id": "semi_ai",
+          "label": "반도체·AI",
+          "color": "#9E351B",
+          "keywords": [
+            "반도체",
+            "AI",
+            "HBM",
+            "파운드리",
+            "삼성전자",
+            "SK하이닉스",
+            "하이닉스",
+            "엔비디아",
+            "브로드컴",
+            "SSD",
+            "오픈AI",
+            "빅테크",
+            "데이터센터"
+          ]
+        },
+        "leadSummary": "金 \"정청래와 많은 얘기, 당 위해 적극 협력\"…鄭 \"할 말 다 했다\"",
+        "bullets": [
+          "金 \"정청래와 많은 얘기, 당 위해 적극 협력\"…鄭 \"할 말 다 했다\"",
+          "미국에서 인공지능(AI) 데이터센터 건설에 대한 반대 여론이 확산하는 가운데 페이스북 모회사 메타가 아마존과 마이크로소프트(MS)에 이어 데이터센터 사업과 관련한 정부와의 비밀유지계약(NDA) 체결 관행을 폐지하기로 했다.",
+          "7일(현지 시간) 뉴욕타임스(NYT)에 따르면 메타는 이날 성명을 통해 앞으로 데이터센터 사업을 추진하는 과정에서 정부 관계자들에게 비밀유지계약 체결을 요구하지 않겠다고 밝혔다."
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "코스피, 반등 성공해 2% 오른 5,328…코스닥도 3%대↑",
+        "source": "연합뉴스",
+        "link": "https://www.yna.co.kr/view/AKR20261208136500008",
+        "pubDate": "2026-12-08T06:37:52.000Z",
+        "theme": {
+          "id": "market_rule",
+          "label": "증시·제도",
+          "color": "#1D4ED8",
+          "keywords": [
+            "코스피",
+            "코스닥",
+            "뉴욕증시",
+            "나스닥",
+            "거래소",
+            "23시간",
+            "공개매수",
+            "자본시장",
+            "공매도",
+            "ETF",
+            "배당",
+            "증권",
+            "상장"
+          ]
+        },
+        "leadSummary": "8일 하락 출발했던 코스피가 반등에 성공해 2% 상승 마감했다.",
+        "bullets": [
+          "8일 하락 출발했던 코스피가 반등에 성공해 2% 상승 마감했다.",
+          "한국거래소에 따르면 이날 코스피는 전 거래일 대비 104.47포인트(2.00%) 오른 5,328.41로 거래를 마쳤다.",
+          "지수는 전장보다 110.30포인트(2.11%) 내린 5,113.64로 출발한 뒤 장 초반 등락을 거듭하다 반등에 성공했다."
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "“코스피 연말까지 4.2% 더 오른다”…한양증권 이벤트 참여자들의 전망",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/stock/12228758",
+        "pubDate": "2026-12-08T03:43:23.000Z",
+        "theme": {
+          "id": "market_rule",
+          "label": "증시·제도",
+          "color": "#1D4ED8",
+          "keywords": [
+            "코스피",
+            "코스닥",
+            "뉴욕증시",
+            "나스닥",
+            "거래소",
+            "23시간",
+            "공개매수",
+            "자본시장",
+            "공매도",
+            "ETF",
+            "배당",
+            "증권",
+            "상장"
+          ]
+        },
+        "leadSummary": "국내 증시가 급등락을 반복하는 가운데서도 투자자들의 연말 증시 상승 기대감은 여전한 것으로 나타났다.",
+        "bullets": [
+          "국내 증시가 급등락을 반복하는 가운데서도 투자자들의 연말 증시 상승 기대감은 여전한 것으로 나타났다.",
+          "한양증권의 연말 종가 예측 이벤트 참여자들은 올해 마지막 거래일까지 코스피와 코스닥이 각각 평균 4.2%, 2.3% 추가 상승할 것으로 내다봤다.",
+          "특히 응답자 4명 중 3명은 내년에도 코스피가 코스닥보다 높은 상승률을 기록할 것으로 예상했다."
+        ]
+      }
+    ],
+    "sources": [
+      "연합뉴스",
+      "매일경제",
+      "뉴시스"
+    ]
+  },
+  "realEstateData": {
+    "collectedAt": "2026-12-08T06:44:11.933Z",
+    "headlineTheme": "서울·수도권 부동산 시장 흐름",
+    "namedExpertCount": 1,
+    "cards": [
+      {
+        "name": "남혁우",
+        "role": "우리은행 부동산연구원",
+        "quote": "행여 내년에 이주가 추진될지 모른다고 우려하는 은마아파트 임차인 사이에서는 아예 주변에서 오래 거주할 만한 집을 찾아 나오려는 분위기도 있다",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/realestate/12227791",
+        "pubDate": "2026-12-07T05:55:09.000Z",
+        "articleTitle": "“송파 넘어 과천까지 악소리 날라”…내년 강남 전세시장 전망 보니",
+        "isNamedExpert": true
+      },
+      {
+        "name": "매일경제 시장 진단",
+        "role": "공급·청약·정비사업 점검",
+        "quote": "서울의 분양가가 전반적으로 치솟으면서 분양가상한제가 적용되는 강남권의 새 아파트가 비강남권 새 아파트보다 싸게 공급되는 ‘가격 역전’ 현상이 나타나고 있다.",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/realestate/12228793",
+        "pubDate": "2026-12-08T04:47:31.000Z",
+        "articleTitle": "“서초 신축 아파트가 마포보다 싸다”…분상제에 뒤집힌 서울 분양가",
+        "isNamedExpert": false
+      },
+      {
+        "name": "매일경제 시장 진단",
+        "role": "공급·청약·정비사업 점검",
+        "quote": "부동산, 특히 주택 투자 중에서 사람들이 관심을 가장 많이 가지는 분야가 재건축과 재개발(정비사업)이다. 하지만 재건축·재개발 하면 흔히 ‘어렵다’, ‘오래 걸린다’, ‘복잡하다’는 인식이 많다.",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/realestate/12228078",
+        "pubDate": "2026-12-07T08:31:47.000Z",
+        "articleTitle": "“비슷한 투자? 완전 달라요”…재건축·재개발 꼭 확인해야 할 것은[부동산 손자병법]",
+        "isNamedExpert": false
+      },
+      {
+        "name": "뉴시스 시장 진단",
+        "role": "전월세·임대차 시장 동향",
+        "quote": "서울에서 재개발·재건축이 진행 중인 정비사업장 63곳의 주민 3명 중 2명은 세입자라는 시민단체 조사 결과가 나왔다. 단체는 여러 정비사업이 동시에 진행돼 이주 수요가 몰리면 전월세난이 심해지고",
+        "source": "뉴시스",
+        "link": "https://www.newsis.com/view/NISX20261208_0003900152",
+        "pubDate": "2026-12-08T03:11:58.000Z",
+        "articleTitle": "서울 정비사업장 63곳 68%가 세입자…경실련 \"전월세난 우려\"",
+        "isNamedExpert": false
+      }
+    ],
+    "topHeadlines": [
+      {
+        "title": "“서초 신축 아파트가 마포보다 싸다”…분상제에 뒤집힌 서울 분양가",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/realestate/12228793"
+      },
+      {
+        "title": "“비슷한 투자? 완전 달라요”…재건축·재개발 꼭 확인해야 할 것은[부동산 손자병법]",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/realestate/12228078"
+      },
+      {
+        "title": "서울 정비사업장 63곳 68%가 세입자…경실련 \"전월세난 우려\"",
+        "source": "뉴시스",
+        "link": "https://www.newsis.com/view/NISX20261208_0003900152"
+      },
+      {
+        "title": "“지금 아파트값 떨어졌어요? 올라갔어요?”…엇갈린 서울 매매가 통계 왜",
+        "source": "매일경제",
+        "link": "https://www.mk.co.kr/news/realestate/12228884"
+      },
+      {
+        "title": "서울 전셋값 2022년 전고점 돌파…내년 전세시장 더 불안",
+        "source": "뉴시스",
+        "link": "https://www.newsis.com/view/NISX20261208_0003900319"
+      }
+    ],
+    "sources": [
+      "매일경제",
+      "뉴시스"
+    ]
+  }
+}
