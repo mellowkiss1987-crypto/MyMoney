@@ -104,3 +104,9 @@ schtasks /create /tn "MyMoney_Monthly" /tr "`"$root\run_monthly.bat`" --no-pause
 schtasks /query /tn "MyMoney_Daily"
 schtasks /delete /tn "MyMoney_Daily" /f
 ```
+
+---
+
+## GitHub 사용 제한 규칙 (영구 금지 조항)
+
+- **GitHub 사용 제한 규칙:** `mellowkiss1987-crypto` GitHub 계정은 순수 소스 코드 백업 전용으로만 사용한다. 어떠한 경우에도 `.github/workflows/*.yml` 생성, `schedule(cron)` 트리거, GitHub Pages Actions 배포, 외부 사이트(Blogger·Threads·시세 수집 등) 연동, GitHub Secrets/Variables 등록을 금지한다. 모든 정기 발행과 자동화는 로컬 PC Windows 작업 스케줄러(`setup_scheduler.bat`)와 `hub_watcher.mjs`에서만 실행한다.
